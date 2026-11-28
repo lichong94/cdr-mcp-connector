@@ -6,6 +6,17 @@
 
 ---
 
+## 仓库地址
+
+| 平台 | 地址 |
+|---|---|
+| GitHub（主仓） | <https://github.com/lichong94/cdr-mcp-connector> |
+| Gitee（镜像） | <https://gitee.com/lichong2/cdr-mcp-connector> |
+
+两仓内容保持一致；本地开发时各加一个远端，`git push origin main && git push gitee main` 即可同步。
+
+---
+
 ## 特性
 
 - **MCP Streamable HTTP 传输**：标准协议，任何 MCP 客户端可接，不需要私有 SDK。
