@@ -1,0 +1,26 @@
+{
+  "page": {"width": 800, "height": 1800, "unit": "mm", "dpi": 100},
+  "background": "#241209",
+  "elements": [
+    {"type": "rect", "x": 0, "y": 0, "w": 800, "h": 16, "fill": "#D99A2B"},
+    {"type": "text", "text": "陕 西 · 周 至 · 特 色 小 吃", "x": 60, "y": 66, "size": 32, "font": "微软雅黑", "color": "#D99A2B", "bold": true, "letter_spacing": 2},
+    {"type": "text", "text": "油茶麻花", "x": 56, "y": 112, "size": 400, "font": "微软雅黑", "color": "#FFFFFF", "bold": true},
+    {"type": "text", "text": "Y O U C H A · M A H U A", "x": 60, "y": 296, "size": 30, "font": "微软雅黑", "color": "#D99A2B", "letter_spacing": 2},
+    {"type": "text", "text": "一碗滚烫油茶，一根金黄麻花", "x": 60, "y": 352, "size": 44, "font": "微软雅黑", "color": "#F2E4CE"},
+    {"type": "image", "path": "C:/cdr-connector/assets/油茶主图.jpg", "x": 30, "y": 440, "w": 740, "h": 555},
+    {"type": "rect", "x": 60, "y": 1040, "w": 8, "h": 46, "fill": "#D99A2B"},
+    {"type": "text", "text": "手工麻花　每日现炸", "x": 90, "y": 1036, "size": 44, "font": "微软雅黑", "color": "#F2E4CE", "bold": true},
+    {"type": "rect", "x": 60, "y": 1120, "w": 8, "h": 46, "fill": "#D99A2B"},
+    {"type": "text", "text": "古法油茶　香浓不腻", "x": 90, "y": 1116, "size": 44, "font": "微软雅黑", "color": "#F2E4CE", "bold": true},
+    {"type": "rect", "x": 60, "y": 1200, "w": 8, "h": 46, "fill": "#D99A2B"},
+    {"type": "text", "text": "老街手艺　趁热才香", "x": 90, "y": 1196, "size": 44, "font": "微软雅黑", "color": "#F2E4CE", "bold": true},
+    {"type": "image", "path": "C:/cdr-connector/assets/麻花特写.jpg", "x": 450, "y": 1024, "w": 320, "h": 240},
+    {"type": "rect", "x": 60, "y": 1320, "w": 680, "h": 5, "fill": "#D99A2B"},
+    {"type": "text", "text": "周至人的一碗老味道", "x": 56, "y": 1360, "size": 180, "font": "微软雅黑", "color": "#D99A2B", "bold": true},
+    {"type": "text", "text": "现 场 现 做　·　热 乎 出 锅　·　来 碗 就 走", "x": 60, "y": 1545, "size": 46, "font": "微软雅黑", "color": "#F2E4CE"},
+    {"type": "text", "text": "周至县传统早点 · 欢迎到店品尝", "x": 60, "y": 1610, "size": 34, "font": "微软雅黑", "color": "#C9B79B"},
+    {"type": "rect", "x": 0, "y": 1700, "w": 800, "h": 100, "fill": "#D99A2B"},
+    {"type": "text", "text": "油 茶 麻 花　·　周 至 老 味", "x": 60, "y": 1738, "size": 50, "font": "微软雅黑", "color": "#241209", "bold": true}
+  ],
+  "export": {"formats": ["png", "jpg", "pdf", "cdr"], "dpi": 100, "name": "周至油茶麻花-展架80x180"}
+}
