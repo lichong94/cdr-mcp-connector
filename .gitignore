@@ -1,0 +1,22 @@
+# 本地配置与运行产物，勿入库
+config.json
+output/
+logs/
+assets/*
+!assets/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# 临时探测脚本
+probe*.py
